@@ -35,7 +35,7 @@ const Navbar = () => {
             Projects
           </NavLink>
           <a
-            href="/Resume.pdf"
+            href="/cv.pdf"
             download="Riya-Banik-Resume.pdf"
             className="text-black hover:text-blue-600"
           >
@@ -78,7 +78,7 @@ const Navbar = () => {
             Projects
           </NavLink>
           <a
-            href="/Resume.pdf"
+            href="/cv.pdf"
             download="Riya-Banik-Resume.pdf"
             className="text-black hover:text-blue-600"
             onClick={() => setIsOpen(false)}

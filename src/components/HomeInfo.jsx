@@ -43,7 +43,7 @@ const HomeInfo = ({ currentStage }) => {
   py-6 px-4 gap-4">
 
   <p className="text-base sm:text-lg font-medium">
-    Worked with many companies and picked up <br /> many skills along the way
+    Worked with many projects and picked up <br /> many skills along the way
   </p>
 
   <Link 

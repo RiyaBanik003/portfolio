@@ -17,6 +17,7 @@ import {
     nodejs,
     pricewise,
     react,
+    snapgram,
     tailwindcss,
     threads,
     twitter
@@ -149,13 +150,13 @@ export const projects = [
         description: 'developed real-time multiplayer chess logic using WebSockets and chess.js library.',
         link: 'https://github.com/RiyaBanik003/chess',
     },
-    // {
-    //     iconUrl: snapgram,
-    //     theme: 'btn-back-pink',
-    //     name: 'Full Stack Instagram Clone',
-    //     description: 'Built a complete clone of Instagram, allowing users to share photos and connect with friends in a familiar social media environment.',
-    //     link: 'https://github.com/adrianhajdin/social_media_app',
-    // },
+    {
+        iconUrl: snapgram,
+        theme: 'btn-back-pink',
+        name: 'Full Stack Social Media App',
+        description: 'Built a complete Social Media App, allowing users to share photos and connect with friends in a familiar social media environment.',
+        link: 'https://socialsphere-frontend.vercel.app/',
+    },
     {
         iconUrl: pricewise,
         theme: 'btn-back-red',
